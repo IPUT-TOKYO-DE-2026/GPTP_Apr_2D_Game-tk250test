@@ -4,6 +4,8 @@
 （ここにゲームの内容説明を記入する）
 
 （プレイ中のスクリーンショットをドラッグ＆ドロップして追加する）
+<img width="961" height="598" alt="image" src="https://github.com/user-attachments/assets/0c8b6ef0-bf68-4830-8c87-934d5275522c" />
+
 
 ## 操作説明
 - （例）矢印キー、若しくはAとDキーで左右に砲台を移動する
